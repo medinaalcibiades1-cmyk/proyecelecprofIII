@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Detalle Estado{% endblock %}
+
+{% block contenido %}
+<h2>Detalle Estado</h2>
+<ul class="list-group">
+    <li class="list-group-item"><strong>Nombre:</strong> {{ estado.nombre }}</li>
+</ul>
+
+<a href="{% url 'lista_estados' %}" class="btn btn-secondary mt-3">Volver</a>
+{% endblock %}

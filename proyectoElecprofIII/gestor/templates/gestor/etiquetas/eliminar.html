@@ -1,0 +1,11 @@
+{% extends "gestor/base.html" %}
+{% block title %}Eliminar Etiqueta{% endblock %}
+{% block content %}
+<h2>Eliminar Etiqueta</h2>
+<p>¿Seguro que quieres eliminar <strong>{{ etiqueta.nombre }}</strong>?</p>
+<form method="post">
+    {% csrf_token %}
+    <button class="btn btn-danger">Sí, eliminar</button>
+    <a href="{% url 'lista_etiquetas' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}

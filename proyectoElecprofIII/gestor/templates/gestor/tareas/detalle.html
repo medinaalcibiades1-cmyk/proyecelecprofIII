@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Detalle Tarea{% endblock %}
+
+{% block contenido %}
+<h2>Detalle Tarea</h2>
+<ul class="list-group">
+    <li class="list-group-item"><strong>Nombre:</strong> {{ tarea.nombre }}</li>
+    <li class="list-group-item"><strong>Proyecto:</strong> {{ tarea.proyecto }}</li>
+    <li class="list-group-item"><strong>Estado:</strong> {{ tarea.estado }}</li>
+    <li class="list-group-item"><strong>Descripción:</strong> {{ tarea.descripcion }}</li>
+</ul>
+
+<a href="{% url 'lista_tareas' %}" class="btn btn-secondary mt-3">Volver</a>
+{% endblock %}
